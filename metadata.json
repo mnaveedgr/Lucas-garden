@@ -1,0 +1,6 @@
+{
+  "name": "Lucas Gardening LTD – Nottingham Gardening & Landscaping",
+  "description": "Professional gardening, grass cutting, hedge trimming, fencing, turf laying, tree surgery, landscaping, and garden clearance services in Nottingham.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
