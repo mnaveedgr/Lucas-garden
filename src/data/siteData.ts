@@ -38,7 +38,7 @@ export const COMPANY_INFO = {
   email: 'contact@lucasgardening.co.uk',
   address: 'Unit 27, Nottingham NG2 4EQ, United Kingdom',
   companyNumber: '13839149',
-  logo: '/assets/aistudio/Lucas-New-Logo-768x768_c06cde72.png',
+  logo: './assets/aistudio/Lucas-New-Logo-768x768_c06cde72.png',
   aboutSummary:
     'Lucas Gardening Ltd in Nottingham provides reliable garden care including grass cutting, hedge trimming, fencing, turf laying, tree surgery, landscaping, overgrown clearance and general maintenance. Friendly, professional and ready to keep your outdoor space looking its best.',
   googleReviewCount: 180,
@@ -151,7 +151,7 @@ export const HERO_SLIDES: HeroSlide[] = [
     headline: 'Expert Gardening & Landscaping Across Nottingham',
     subtext:
       'Comprehensive garden care tailored to Nottingham’s climate, soil, and local environment—from weekly grass cutting to complete outdoor transformations.',
-    image: '/assets/aistudio/Lucas-Gardening-Service-Nottingham.jpg_72ad8a49.webp',
+    image: './assets/aistudio/Lucas-Gardening-Service-Nottingham.jpg_72ad8a49.webp',
     ctaLabel: 'Request Free Quote',
   },
   {
@@ -160,7 +160,7 @@ export const HERO_SLIDES: HeroSlide[] = [
     headline: 'Crisp Hedge Shaping & Seasonal Maintenance',
     subtext:
       'Neat boundary lines, ornamental shaping, and dependable seasonal maintenance carried out by fully insured local specialists.',
-    image: '/assets/aistudio/pexels-shvetsa-5231138-scaled_2b354e12.webp',
+    image: './assets/aistudio/pexels-shvetsa-5231138-scaled_2b354e12.webp',
     ctaLabel: 'Explore Hedge Trimming',
     targetServiceSlug: 'hedge-trimming',
   },
@@ -170,7 +170,7 @@ export const HERO_SLIDES: HeroSlide[] = [
     headline: 'Durable Fencing Built for Nottingham Homes',
     subtext:
       'Custom timber panels, concrete gravel boards, picket fencing, and sturdy garden gates installed cleanly with lasting workmanship.',
-    image: '/assets/aistudio/pexels-ana-dolidze-70590853-27331106-1637x2048_77a0ced3.webp',
+    image: './assets/aistudio/pexels-ana-dolidze-70590853-27331106-1637x2048_77a0ced3.webp',
     ctaLabel: 'Explore Fencing',
     targetServiceSlug: 'fencing-contractors',
   },
@@ -180,7 +180,7 @@ export const HERO_SLIDES: HeroSlide[] = [
     headline: 'Overgrown Garden Clearance & Fresh Turf',
     subtext:
       'Transform neglected or unruly plots back into usable outdoor living spaces with full green-waste removal and ground preparation.',
-    image: '/assets/aistudio/Grass-cutting-Service-in-Nottingham_8376e25d.jpg',
+    image: './assets/aistudio/Grass-cutting-Service-in-Nottingham_8376e25d.jpg',
     ctaLabel: 'Explore Clearance',
     targetServiceSlug: 'overgrown-garden-clearance',
   },
@@ -193,7 +193,7 @@ export const RECENT_WORKS: GalleryItem[] = [
     serviceSlug: 'grass-cutting',
     category: 'Grass Cutting',
     location: 'West Bridgford, Nottingham',
-    image: '/assets/aistudio/Grass-cutting-Service-in-Nottingham_8376e25d.jpg',
+    image: './assets/aistudio/Grass-cutting-Service-in-Nottingham_8376e25d.jpg',
     caption: 'Overgrown rear lawn cut, striped, and neatly edged along side hedges.',
   },
   {
@@ -202,7 +202,7 @@ export const RECENT_WORKS: GalleryItem[] = [
     serviceSlug: 'hedge-trimming',
     category: 'Hedge Trimming',
     location: 'Mapperley, Nottingham',
-    image: '/assets/aistudio/Hedge-trimming-in-Nottingham-768x768_6a06b12a.jpg',
+    image: './assets/aistudio/Hedge-trimming-in-Nottingham-768x768_6a06b12a.jpg',
     caption: 'Tall driveway hedge brought back to crisp geometric lines with full debris clearance.',
   },
   {
@@ -211,7 +211,7 @@ export const RECENT_WORKS: GalleryItem[] = [
     serviceSlug: 'fencing-contractors',
     category: 'Fencing Contractors',
     location: 'Carlton, Nottingham',
-    image: '/assets/aistudio/Lucas-Fencing-contractors-Nottingham_5bb20fa4.jpg',
+    image: './assets/aistudio/Lucas-Fencing-contractors-Nottingham_5bb20fa4.jpg',
     caption: 'Old leaning panels replaced with closeboard timber fencing, concrete posts, and matching gate.',
   },
   {
@@ -220,7 +220,7 @@ export const RECENT_WORKS: GalleryItem[] = [
     serviceSlug: 'turf-laying',
     category: 'Turf Laying',
     location: 'Beeston, Nottingham',
-    image: '/assets/aistudio/turf-768x757_9b2334aa.jpeg',
+    image: './assets/aistudio/turf-768x757_9b2334aa.jpeg',
     caption: 'Ground cleared, levelled, and laid with fresh premium turf rolls with tight seams.',
   },
   {
@@ -229,7 +229,7 @@ export const RECENT_WORKS: GalleryItem[] = [
     serviceSlug: 'gravel-and-small-paving',
     category: 'Gravel & Small Paving',
     location: 'Sherwood, Nottingham',
-    image: '/assets/aistudio/yu-768x758_6712e30e.jpeg',
+    image: './assets/aistudio/yu-768x758_6712e30e.jpeg',
     caption: 'Weedy front plot converted into weed-membrane gravel surfacing with a circular paving centrepiece.',
   },
   {
@@ -238,7 +238,7 @@ export const RECENT_WORKS: GalleryItem[] = [
     serviceSlug: 'planters',
     category: 'Planters',
     location: 'Wollaton, Nottingham',
-    image: '/assets/aistudio/uy-768x751_d664bebf.jpeg',
+    image: './assets/aistudio/uy-768x751_d664bebf.jpeg',
     caption: 'L-shaped treated timber sleeper planter installed neatly along a trimmed privet boundary.',
   },
   {
@@ -247,7 +247,7 @@ export const RECENT_WORKS: GalleryItem[] = [
     serviceSlug: 'tree-surgery',
     category: 'Tree Surgery',
     location: 'Arnold, Nottingham',
-    image: '/assets/aistudio/Tree-surgery-in-Nottingham-768x768_f06281f1.jpg',
+    image: './assets/aistudio/Tree-surgery-in-Nottingham-768x768_f06281f1.jpg',
     caption: 'Safe climbing crown work and branch thinning above garden boundary fencing.',
   },
   {
@@ -256,7 +256,7 @@ export const RECENT_WORKS: GalleryItem[] = [
     serviceSlug: 'landscaping-services',
     category: 'Landscaping Services',
     location: 'Ruddington, Nottingham',
-    image: '/assets/aistudio/Nottingham-Landscaping-service-768x768_4d2cb7dd.jpg',
+    image: './assets/aistudio/Nottingham-Landscaping-service-768x768_4d2cb7dd.jpg',
     caption: 'Curved flowerbed borders edged, mulched, and paired with freshly trimmed lawn.',
   },
   {
@@ -265,7 +265,7 @@ export const RECENT_WORKS: GalleryItem[] = [
     serviceSlug: 'overgrown-garden-clearance',
     category: 'Overgrown Clearance',
     location: 'Gedling, Nottingham',
-    image: '/assets/aistudio/Overgrown-garden-clearance-Nottingham-768x768_c03121c0.jpg',
+    image: './assets/aistudio/Overgrown-garden-clearance-Nottingham-768x768_c03121c0.jpg',
     caption: 'Dense brambles, weeds, and tall grass cleared back to bare cultivated topsoil.',
   },
   {
@@ -274,7 +274,7 @@ export const RECENT_WORKS: GalleryItem[] = [
     serviceSlug: 'garden-maintenance',
     category: 'Garden Maintenance',
     location: 'West Bridgford, Nottingham',
-    image: '/assets/aistudio/Garden-maintenance-in-Nottingham-768x768_60bd27b0.jpg',
+    image: './assets/aistudio/Garden-maintenance-in-Nottingham-768x768_60bd27b0.jpg',
     caption: 'Laurel hedge reduced and shaped alongside lawn mowing and patio upkeep.',
   },
   {
@@ -283,7 +283,7 @@ export const RECENT_WORKS: GalleryItem[] = [
     serviceSlug: 'hedge-trimming',
     category: 'Hedge Trimming',
     location: 'Beeston, Nottingham',
-    image: '/assets/aistudio/Hedge-trimming-Service-in-Nottingham_d9643524.jpg',
+    image: './assets/aistudio/Hedge-trimming-Service-in-Nottingham_d9643524.jpg',
     caption: 'Front garden and driveway hedges trimmed level for sharp kerb appeal.',
   },
   {
@@ -292,7 +292,7 @@ export const RECENT_WORKS: GalleryItem[] = [
     serviceSlug: 'fencing-contractors',
     category: 'Fencing Contractors',
     location: 'Hucknall, Nottingham',
-    image: '/assets/aistudio/Fencing-Nottingham_26b78811.jpg',
+    image: './assets/aistudio/Fencing-Nottingham_26b78811.jpg',
     caption: 'Extended timber feather-edge fencing secured to sturdy posts for full garden privacy.',
   },
   {
@@ -301,7 +301,7 @@ export const RECENT_WORKS: GalleryItem[] = [
     serviceSlug: 'fencing-contractors',
     category: 'Fencing Contractors',
     location: 'Lenton, Nottingham',
-    image: '/assets/aistudio/Fencing-contractors-Nottingham-1_1fd8e145.jpg',
+    image: './assets/aistudio/Fencing-contractors-Nottingham-1_1fd8e145.jpg',
     caption: 'Overgrown ivy cleared and broken timber panels replaced with concrete gravel boards.',
   },
   {
@@ -310,7 +310,7 @@ export const RECENT_WORKS: GalleryItem[] = [
     serviceSlug: 'grass-cutting',
     category: 'Grass Cutting',
     location: 'Nottingham City Centre',
-    image: '/assets/aistudio/Nottingham-Grass-cutting_8aea2d0e.jpg',
+    image: './assets/aistudio/Nottingham-Grass-cutting_8aea2d0e.jpg',
     caption: 'Long overgrown grass cut down and brick paths swept clean around box shrubs.',
   },
   {
@@ -319,7 +319,7 @@ export const RECENT_WORKS: GalleryItem[] = [
     serviceSlug: 'grass-cutting',
     category: 'Grass Cutting',
     location: 'Bulwell, Nottingham',
-    image: '/assets/aistudio/67-768x750_a31fb7f5.jpeg',
+    image: './assets/aistudio/67-768x750_a31fb7f5.jpeg',
     caption: 'Commercial-grade mowers restoring an overgrown meadow-height garden lawn.',
   },
   {
@@ -328,7 +328,7 @@ export const RECENT_WORKS: GalleryItem[] = [
     serviceSlug: 'overgrown-garden-clearance',
     category: 'Overgrown Clearance',
     location: 'Basford, Nottingham',
-    image: '/assets/aistudio/Overgrown-garden-clearance-Nottingham-1-1536x1536_1b92380a.webp',
+    image: './assets/aistudio/Overgrown-garden-clearance-Nottingham-1-1536x1536_1b92380a.webp',
     caption: 'Front shingle driveway weeded and back garden cleared with crisp green lawn.',
   },
   {
@@ -337,7 +337,7 @@ export const RECENT_WORKS: GalleryItem[] = [
     serviceSlug: 'overgrown-garden-clearance',
     category: 'Overgrown Clearance',
     location: 'Clifton, Nottingham',
-    image: '/assets/aistudio/Overgrown-garden-clearance-service-in-Nottingham-1536x1536_0dc2104a.jpg',
+    image: './assets/aistudio/Overgrown-garden-clearance-service-in-Nottingham-1536x1536_0dc2104a.jpg',
     caption: 'Old turf dug out and cultivated ready for fresh planting or new lawn installation.',
   },
   {
@@ -346,7 +346,7 @@ export const RECENT_WORKS: GalleryItem[] = [
     serviceSlug: 'hedge-trimming',
     category: 'Hedge Trimming',
     location: 'Sneinton, Nottingham',
-    image: '/assets/aistudio/Hedge-trimming-Nottingham-1536x1536_9a886c40.webp',
+    image: './assets/aistudio/Hedge-trimming-Nottingham-1536x1536_9a886c40.webp',
     caption: 'Both long boundary hedges trimmed symmetrically with striped central lawn.',
   },
 ];

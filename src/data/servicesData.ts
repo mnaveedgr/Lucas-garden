@@ -47,7 +47,7 @@ export const SERVICES: ServiceDetail[] = [
     pageTitle: 'Grass Cutting Nottingham – Lucas Gardening LTD',
     heroIntro:
       'At Lucas Gardening LTD, we provide professional grass cutting Nottingham services to keep your lawn looking lush, healthy, and well-maintained. Serving homes and businesses across Nottingham, our experienced team combines local knowledge with precision equipment to deliver consistent, high-quality results. Whether you need weekly maintenance or one-off mowing, we ensure your lawn remains vibrant throughout the seasons.',
-    heroImage: '/assets/aistudio/Lucas-Gardening-Service-Nottingham.jpg_72ad8a49.webp',
+    heroImage: './assets/aistudio/Lucas-Gardening-Service-Nottingham.jpg_72ad8a49.webp',
     sectionHeading: 'Professional Grass Cutting Services in Nottingham',
     sectionParagraph:
       'Maintaining your lawn isn’t just about aesthetics. Regular grass cutting Nottingham promotes stronger roots, denser grass, and reduces weeds. Our services are designed to suit gardens of all sizes, from small city lawns to large, overgrown plots. With tailored schedules and expert techniques, we help Nottingham homeowners achieve lawns they can be proud of.',
@@ -139,7 +139,7 @@ export const SERVICES: ServiceDetail[] = [
     pageTitle: 'Hedge Trimming Nottingham – Lucas Gardening LTD',
     heroIntro:
       'At Lucas Gardening LTD, we specialize in hedge trimming Nottingham, providing professional, reliable services for both residential and commercial properties. A well-maintained hedge not only enhances the beauty of your garden but also promotes healthy growth, prevents overgrowth, and maintains safety around your property. Our experienced team uses professional tools and techniques to deliver precise, clean cuts every time.',
-    heroImage: '/assets/aistudio/pexels-shvetsa-5231138-scaled_2b354e12.webp',
+    heroImage: './assets/aistudio/pexels-shvetsa-5231138-scaled_2b354e12.webp',
     sectionHeading: 'Professional Hedge Trimming Services in Nottingham',
     sectionParagraph:
       'Regular hedge trimming Nottingham is essential to maintain a neat, attractive garden. Our services are tailored to suit all hedge types and sizes, from small domestic hedges to large commercial boundaries. We combine local knowledge, seasonal expertise, and professional equipment to ensure your hedges stay healthy and visually appealing throughout the year.',
@@ -241,7 +241,7 @@ export const SERVICES: ServiceDetail[] = [
     pageTitle: 'Fencing Contractors Nottingham – Lucas Gardening LTD',
     heroIntro:
       'At Lucas Gardening LTD, we provide professional fencing contractors Nottingham services to enhance the security, privacy, and appearance of your property. With years of experience and local expertise, our team delivers tailored fencing solutions for homes, gardens, and commercial properties across Nottingham. From timber fences to panel, picket, and security fencing, we ensure durable, high-quality installations with a professional finish.',
-    heroImage: '/assets/aistudio/pexels-ana-dolidze-70590853-27331106-1637x2048_77a0ced3.webp',
+    heroImage: './assets/aistudio/pexels-ana-dolidze-70590853-27331106-1637x2048_77a0ced3.webp',
     sectionHeading: 'Expert Fencing Services in Nottingham',
     sectionParagraph:
       'Our fencing contractors Nottingham services are designed to meet all your garden and property needs. We combine expert craftsmanship with premium materials, creating fences that not only protect but also complement your outdoor spaces. Whether you require a new installation, repair, or commercial fencing solution, our team delivers reliable results with attention to detail.',
@@ -345,7 +345,7 @@ export const SERVICES: ServiceDetail[] = [
     pageTitle: 'Overgrown Garden Clearance Nottingham',
     heroIntro:
       'If your garden in Nottingham has become too much to manage, Lucas Gardening LTD is here to help. Our overgrown garden clearance service is designed to bring neglected outdoor spaces back to life, removing weeds, trimming shrubs, clearing debris, and responsibly disposing of garden waste. Whether you live in the heart of the city or in the surrounding postcodes, our team delivers professional garden clearance with care and attention.',
-    heroImage: '/assets/aistudio/Overgrown-garden-clearance-Nottingham-768x768_c03121c0.jpg',
+    heroImage: './assets/aistudio/Overgrown-garden-clearance-Nottingham-768x768_c03121c0.jpg',
     sectionHeading: 'Professional Overgrown Garden Clearance Across Nottingham',
     sectionParagraph:
       'At Lucas Gardening LTD, we handle every aspect of overgrown garden clearance in Nottingham. A well‑maintained garden not only looks better but adds value to your property and gives you more space to enjoy outdoors. Our services focus on both property enhancement and long‑term garden health.',
@@ -434,7 +434,7 @@ export const SERVICES: ServiceDetail[] = [
     pageTitle: 'Turf Laying Nottingham – Lucas Gardening LTD',
     heroIntro:
       'At Lucas Gardening LTD, we specialise in professional turf laying in Nottingham, delivering beautiful, healthy lawns for homes and businesses. Whether you want an instant green garden, a low-maintenance lawn, or a commercial landscape, our expert team ensures every turf installation is flawless.',
-    heroImage: '/assets/aistudio/turf-768x757_9b2334aa.jpeg',
+    heroImage: './assets/aistudio/turf-768x757_9b2334aa.jpeg',
     sectionHeading: 'Why Choose Lucas Gardening LTD for Turf Laying in Nottingham?',
     sectionParagraph:
       'When it comes to turf, experience and quality matter. Our team brings years of local expertise to every project, ensuring your lawn thrives in Nottingham’s unique soil and climate.',
@@ -527,7 +527,7 @@ export const SERVICES: ServiceDetail[] = [
     pageTitle: 'Tree Surgery Nottingham – Professional Tree Care by Lucas Gardening LTD',
     heroIntro:
       'Maintaining healthy, safe, and beautiful trees requires professional care. Lucas Gardening LTD provides expert tree surgery in Nottingham, working with certified arborists to deliver comprehensive solutions from pruning and removal to emergency tree services—keeping your trees safe and your property looking its best.',
-    heroImage: '/assets/aistudio/Tree-surgery-in-Nottingham-768x768_f06281f1.jpg',
+    heroImage: './assets/aistudio/Tree-surgery-in-Nottingham-768x768_f06281f1.jpg',
     sectionHeading: 'Expert Tree Surgery Services in Nottingham',
     sectionParagraph:
       'At Lucas Gardening LTD, we offer a complete range of tree surgery services tailored to Nottingham homeowners and businesses. Whether you need regular maintenance, emergency support, or a full tree removal, our team is ready to help.',
@@ -618,7 +618,7 @@ export const SERVICES: ServiceDetail[] = [
     pageTitle: 'Landscaping Services Nottingham – Lucas Gardening LTD',
     heroIntro:
       'Transform your outdoor spaces with Lucas Gardening LTD, the trusted choice for landscaping services in Nottingham. Whether you’re looking to revamp your garden, install a new patio, or maintain your lawn, our team of skilled Nottingham landscapers delivers expert results with a focus on quality, style, and sustainability.',
-    heroImage: '/assets/aistudio/Nottingham-Landscaping-service-768x768_4d2cb7dd.jpg',
+    heroImage: './assets/aistudio/Nottingham-Landscaping-service-768x768_4d2cb7dd.jpg',
     sectionHeading: 'Why Choose Lucas Gardening LTD for Landscaping in Nottingham?',
     sectionParagraph:
       'Our team brings years of experience in both residential and commercial landscaping projects. We understand Nottingham’s soil, weather, and plant preferences, ensuring your garden thrives all year round.',
@@ -712,7 +712,7 @@ export const SERVICES: ServiceDetail[] = [
     pageTitle: 'Garden Maintenance Nottingham – Lucas Gardening LTD',
     heroIntro:
       'Keep your outdoor space neat, vibrant, and effortless throughout every season. Lucas Gardening LTD delivers dependable residential and commercial garden maintenance across Nottingham—combining lawn mowing, border weeding, shrub pruning, hedge care, and tidy waste clearance on a schedule that suits you.',
-    heroImage: '/assets/aistudio/Garden-maintenance-in-Nottingham-768x768_60bd27b0.jpg',
+    heroImage: './assets/aistudio/Garden-maintenance-in-Nottingham-768x768_60bd27b0.jpg',
     sectionHeading: 'Reliable All-Year Garden Maintenance in Nottingham',
     sectionParagraph:
       'Whether you need regular fortnightly visits, seasonal spring/autumn tidy-ups, or multi-task catch-up maintenance for front and back gardens, our team turns up on time, works steadily, and leaves paths, patios, and borders spotless.',
@@ -796,7 +796,7 @@ export const SERVICES: ServiceDetail[] = [
     pageTitle: 'Gravel and Small Paving Nottingham – Lucas Gardening LTD',
     heroIntro:
       'Looking to transform your Nottingham garden or outdoor space? Lucas Gardening LTD offers professional gravel and small paving services tailored for homes, patios, driveways, pathways, and decorative garden areas. With local expertise across Nottingham, we deliver practical, low-maintenance solutions that enhance both beauty and functionality.',
-    heroImage: '/assets/aistudio/yu-768x758_6712e30e.jpeg',
+    heroImage: './assets/aistudio/yu-768x758_6712e30e.jpeg',
     sectionHeading: 'Professional Gravel and Small Paving Services in Nottingham',
     sectionParagraph:
       'At Lucas Gardening LTD, we specialize in reliable gravel and small paving solutions for gardens, patios, and driveways. Whether it’s a small garden path or a decorative patio, we ensure every project is completed to a high standard with minimal disruption to your home.',
@@ -894,7 +894,7 @@ export const SERVICES: ServiceDetail[] = [
     pageTitle: 'Planters Nottingham – Stylish and Durable Garden Solutions by Lucas Gardening LTD',
     heroIntro:
       'Transform your Nottingham garden with premium planters from Lucas Gardening LTD. Whether you want to enhance your patio, balcony, or outdoor space, our durable and stylish planters are designed to suit every home and garden style.',
-    heroImage: '/assets/aistudio/uy-768x751_d664bebf.jpeg',
+    heroImage: './assets/aistudio/uy-768x751_d664bebf.jpeg',
     sectionHeading: 'Why Choose Lucas Gardening LTD for Planters in Nottingham?',
     sectionParagraph:
       'Custom timber sleepers and thoughtfully positioned planters bring structure, greenery, and seasonal colour even to compact or paved gardens across Nottingham.',

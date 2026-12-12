@@ -43,7 +43,7 @@ export const WhyChooseSection: React.FC<{ onRequestQuote: () => void }> = ({
             <div className="h-full min-h-[360px] rounded-2xl overflow-hidden border border-[#111A14]/10 bg-[#E3E7DF]">
               {!imgFailed ? (
                 <img
-                  src="/assets/aistudio/pexels-ana-dolidze-70590853-27331106-1637x2048_77a0ced3.webp"
+                  src="./assets/aistudio/pexels-ana-dolidze-70590853-27331106-1637x2048_77a0ced3.webp"
                   alt="Timber garden gate and fencing craftsmanship in Nottingham"
                   referrerPolicy="no-referrer"
                   onError={() => setImgFailed(true)}
